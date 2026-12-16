@@ -24,6 +24,7 @@
       frag.appendChild(d);
     }
     b.appendChild(frag);
+    b.style.setProperty('--tl', t + 'px');
     b.classList.add('armado');
     b.dataset.fin = Math.round((nc + nr) * paso + idx * 140 + 650);
   }
@@ -53,7 +54,7 @@
     const attr = w < 768 ? 'imgC' : 'img';
     $$('.blq', plaza).forEach(b => { $('.fondo', b).style.backgroundImage = `url(${b.dataset[attr] || b.dataset.img})`; });
     if (!html.classList.contains('intro-lista')) requestAnimationFrame(() => $$('.blq', plaza).forEach((b, i) => {
-      if (getComputedStyle(b).display !== 'none') taparBloque(b, t / 2, i);
+      if (getComputedStyle(b).display !== 'none') taparBloque(b, w >= 1100 ? t : t / 2, i);
     }));
   }
   armarPlaza(true);
@@ -119,6 +120,8 @@
         const dy = lr.top + lr.height / 2 - (rr.top + rr.height / 2);
         intro.style.setProperty('--vuelo', `translate(${dx}px,${dy}px) scale(${s}) rotate(360deg)`);
         intro.classList.add('vuela'); html.classList.add('intro-vuela');
+        // la plaza empieza a destaparse debajo mientras el reloj vuela: al levantarse la intro ya se ven las fotos
+        $$('.blq', plaza || document).forEach(voltear);
         // las baldosas se levantan cuando el reloj ya está llegando al logo
         setTimeout(() => { intro.classList.add('sale'); terminarIntro(); setTimeout(() => { intro.remove(); html.classList.remove('intro-vuela'); }, celu ? 900 : 1100); }, 220);
       }, 380);

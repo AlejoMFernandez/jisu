@@ -102,7 +102,7 @@ body.bloq{overflow:hidden}
 .plaza h1{line-height:1.12}
 .blq{position:relative;overflow:hidden;perspective:900px}
 .blq .fondo{position:absolute;inset:0;background-size:cover;background-position:var(--bp,center)}
-.blq .tl{position:absolute;width:calc(var(--t)/2 + .5px);height:calc(var(--t)/2 + .5px);background:var(--baldosa);box-shadow:inset 1.5px 1.5px 0 var(--junta);transform-origin:bottom;backface-visibility:hidden;z-index:2;
+.blq .tl{position:absolute;width:calc(var(--tl,calc(var(--t)/2)) + .5px);height:calc(var(--tl,calc(var(--t)/2)) + .5px);background:var(--baldosa);box-shadow:inset 1.5px 1.5px 0 var(--junta);transform-origin:bottom;backface-visibility:hidden;z-index:2;
   transition:transform .5s cubic-bezier(.55,0,.35,1),opacity .25s .25s;transition-delay:var(--d)}
 .blq.voltea .tl{transform:perspective(400px) rotateX(-95deg);opacity:0}
 .blq::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;
@@ -497,7 +497,6 @@ html.pill-off .kit-demo-pill{opacity:0;pointer-events:none;transform:translateY(
 }
 @media (min-width:1100px) and (max-height:760px){.rl-info .des{display:none}}
 @media (max-width:767px){
-  .momentos{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}
   .toast{top:auto;bottom:calc(88px + env(safe-area-inset-bottom));transform:translate(-50%,12px)}
   .toast.ver{transform:translate(-50%,0)}
 }
@@ -507,3 +506,10 @@ html.pill-off .kit-demo-pill{opacity:0;pointer-events:none;transform:translateY(
 .con-intro .intro{background:var(--masilla)}
 .con-intro .intro.armada,.intro.sale{background:none}
 .menu p a{font:inherit;display:inline-block;min-height:44px;line-height:44px;animation:none;padding:0;text-decoration:underline;text-underline-offset:3px}
+/* revisión 4: pestañas fijas con desvanecido opaco (nada se ve a través) */
+.mom-wrap{position:sticky;top:64px;z-index:5;margin:0 calc(var(--pad)*-1)}
+.mom-wrap .momentos{position:static;margin:0}
+.mom-wrap::after{content:"";position:absolute;top:0;bottom:0;right:0;width:56px;background:linear-gradient(90deg,rgba(242,240,230,0),var(--papel) 80%);pointer-events:none}
+@media (min-width:1100px){.mom-wrap{display:contents}.mom-wrap::after{display:none}.mom-wrap .momentos{position:sticky}}
+.plaza .blq .tl{background-image:linear-gradient(var(--junta) 1.5px,transparent 1.5px),linear-gradient(90deg,var(--junta) 1.5px,transparent 1.5px);background-size:calc(var(--t)/2) calc(var(--t)/2)}
+@media (max-width:767px){.toast{width:calc(100vw - 40px);text-align:center}}
