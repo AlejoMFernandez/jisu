@@ -513,3 +513,4 @@ html.pill-off .kit-demo-pill{opacity:0;pointer-events:none;transform:translateY(
 @media (min-width:1100px){.mom-wrap{display:contents}.mom-wrap::after{display:none}.mom-wrap .momentos{position:sticky}}
 .plaza .blq .tl{background-image:linear-gradient(var(--junta) 1.5px,transparent 1.5px),linear-gradient(90deg,var(--junta) 1.5px,transparent 1.5px);background-size:calc(var(--t)/2) calc(var(--t)/2)}
 @media (max-width:767px){.toast{width:calc(100vw - 40px);text-align:center}}
+html{scrollbar-gutter:stable}
