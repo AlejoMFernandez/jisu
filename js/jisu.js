@@ -104,6 +104,7 @@
     let h = '';
     for (let y = 0; y < ir; y++) for (let x = 0; x < ic; x++) h += `<i style="--d:${Math.round(Math.hypot(x - cx, (y - cy) * 1.1) * (celu ? 55 : 32))}ms"></i>`;
     grid.innerHTML = h;
+    intro.classList.add('armada');
     const logo = $('.barra .logo img');
     Promise.race([
       Promise.all([document.fonts ? document.fonts.ready : 0, new Promise(r => setTimeout(r, celu ? 950 : 1150))]),
@@ -117,9 +118,9 @@
         const dx = lr.left + lr.height * 1.12 / 2 - (rr.left + rr.width / 2);
         const dy = lr.top + lr.height / 2 - (rr.top + rr.height / 2);
         intro.style.setProperty('--vuelo', `translate(${dx}px,${dy}px) scale(${s}) rotate(360deg)`);
-        intro.classList.add('vuela');
+        intro.classList.add('vuela'); html.classList.add('intro-vuela');
         // las baldosas se levantan cuando el reloj ya está llegando al logo
-        setTimeout(() => { intro.classList.add('sale'); terminarIntro(); setTimeout(() => intro.remove(), celu ? 900 : 1100); }, 300);
+        setTimeout(() => { intro.classList.add('sale'); terminarIntro(); setTimeout(() => { intro.remove(); html.classList.remove('intro-vuela'); }, celu ? 900 : 1100); }, 220);
       }, 380);
     });
   } else { intro && intro.remove(); terminarIntro(); }
@@ -134,7 +135,7 @@
   /* la píldora "Probá el panel" se esconde mientras el hero o el reloj están en pantalla */
   const tapan = new Set();
   const ioPill = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? tapan.add(e.target) : tapan.delete(e.target)); html.classList.toggle('pill-off', tapan.size > 0); }, { threshold: .15 });
-  [plaza, $('.rl-obj'), $('.calib'), $('.fila'), $('.sedes'), $('.pie')].forEach(el => el && ioPill.observe(el));
+  [plaza, $('.rl-obj'), $('.calib'), $('.fila'), $('.sedes'), $('.pie'), $('.carta-pie')].forEach(el => el && ioPill.observe(el));
 
   /* ---------------- barra y menú ---------------- */
   const barra = $('.barra');
