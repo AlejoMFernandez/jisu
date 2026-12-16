@@ -73,6 +73,13 @@
     if (!e.target.classList.contains('armado')) taparBloque(e.target, 56);
     voltear(e.target);
   }), { threshold: .2 });
+  // en la tira horizontal la foto que asoma casi nunca llega al 20 %: se da vuelta apenas se ve
+  const ioTira = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    ioTira.unobserve(e.target);
+    if (!e.target.classList.contains('armado')) taparBloque(e.target, 56);
+    voltear(e.target);
+  }), { threshold: .02 });
 
   /* ---------------- intro ---------------- */
   const intro = $('.intro');
@@ -81,7 +88,7 @@
     html.classList.remove('con-intro');
     document.body.classList.remove('bloq');
     $$('.blq', plaza || document).forEach(voltear);
-    fotos.forEach(b => { ioCerca.observe(b); ioFoto.observe(b); });
+    fotos.forEach(b => { ioCerca.observe(b); (b.closest('.sec-track') ? ioTira : ioFoto).observe(b); });
     observar();
   }
   if (html.classList.contains('con-intro') && intro) {
@@ -127,7 +134,7 @@
   /* la píldora "Probá el panel" se esconde mientras el hero o el reloj están en pantalla */
   const tapan = new Set();
   const ioPill = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? tapan.add(e.target) : tapan.delete(e.target)); html.classList.toggle('pill-off', tapan.size > 0); }, { threshold: .15 });
-  [plaza, $('.rl-obj'), $('.calib')].forEach(el => el && ioPill.observe(el));
+  [plaza, $('.rl-obj'), $('.calib'), $('.fila'), $('.sedes'), $('.pie')].forEach(el => el && ioPill.observe(el));
 
   /* ---------------- barra y menú ---------------- */
   const barra = $('.barra');

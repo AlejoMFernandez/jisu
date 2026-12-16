@@ -64,7 +64,7 @@ body.bloq{overflow:hidden}
 
 /* ---------- INTRO: el reloj se vacía, se da vuelta y las baldosas se levantan ---------- */
 .intro{display:none}
-.con-intro .intro{display:block;position:fixed;inset:0;z-index:100;pointer-events:none;animation:intro-seguro 0s 5s forwards}
+.con-intro .intro,.intro.sale{display:block;position:fixed;inset:0;z-index:100;pointer-events:none;animation:intro-seguro 0s 5s forwards}
 @keyframes intro-seguro{to{visibility:hidden}}
 .intro-baldosas{position:absolute;inset:0;display:grid;grid-template-columns:repeat(var(--ic,8),1fr);grid-auto-rows:1fr}
 .intro-baldosas i{background:var(--masilla);box-shadow:inset 0 0 0 1px rgba(34,31,32,.05);transform-origin:top;backface-visibility:hidden}
@@ -97,7 +97,7 @@ body.bloq{overflow:hidden}
   background-color:var(--baldosa);
   background-image:linear-gradient(var(--junta) 1.5px,transparent 1.5px),linear-gradient(90deg,var(--junta) 1.5px,transparent 1.5px);
   background-size:calc(var(--t)/2) calc(var(--t)/2);overflow:clip}
-.plaza h1{grid-column:2/-2;grid-row:3/7;align-self:center;font-size:calc(var(--t)*1.86);position:relative;z-index:2}
+.plaza h1{grid-column:2/-2;grid-row:2/7;align-self:end;font-size:calc(var(--t)*1.86);position:relative;z-index:2}
 .plaza h1 .ln{display:block}
 .plaza h1{line-height:1.12}
 .blq{position:relative;overflow:hidden;perspective:900px}
@@ -107,9 +107,9 @@ body.bloq{overflow:hidden}
 .blq.voltea .tl{transform:perspective(400px) rotateX(-95deg);opacity:0}
 .blq::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;
   background-image:linear-gradient(rgba(240,237,228,.42) 1px,transparent 1px),linear-gradient(90deg,rgba(240,237,228,.42) 1px,transparent 1px);background-size:calc(var(--t)/2) calc(var(--t)/2)}
-.blq-plaza{grid-column:2/-2;grid-row:7/-10;--bp:50% 62%}
+.blq-plaza{grid-column:2/-2;grid-row:8/-12;--bp:50% 62%}
 .blq-banco,.blq-latte{display:none}
-.plaza .placa{grid-column:2/-2;grid-row:-9/-2;background:var(--masilla);padding:calc(var(--t)*.55) calc(var(--t)*.6);display:flex;flex-direction:column;justify-content:center;gap:14px;position:relative;z-index:2}
+.plaza .placa{grid-column:2/-2;grid-row:-11/-2;background:var(--masilla);padding:calc(var(--t)*.55) calc(var(--t)*.6);display:flex;flex-direction:column;justify-content:safe center;gap:14px;position:relative;z-index:2}
 .placa p{margin:0;font-size:16px;line-height:1.55;max-width:46ch}
 .placa .acc{display:flex;gap:10px 18px;flex-wrap:wrap;align-items:center}
 .placa .acc .btn{flex:none}
@@ -158,7 +158,7 @@ body.bloq{overflow:hidden}
 .rl-info{position:absolute;left:0;right:0;bottom:7%;height:56%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;gap:4px;padding:0 17%;color:var(--tinta);transition:opacity .25s}
 .rl-info .cat{font:600 12px/1 var(--txt);letter-spacing:.18em;text-transform:uppercase}
 .rl-info .nom{font:700 calc(var(--W)*.085)/1 var(--tit);text-transform:uppercase;white-space:nowrap}
-.rl-info .des{font-size:14px;line-height:1.35;height:1.35em;overflow:hidden;width:100%;white-space:nowrap;text-overflow:ellipsis}
+.rl-info .des{font-size:14px;line-height:1.35;height:2.7em;overflow:hidden;width:100%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .rl-info .pre{font:600 15px/1.3 var(--txt);letter-spacing:.06em}
 .rl-listo{position:absolute;left:0;right:0;bottom:30%;height:46%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;color:var(--masilla);padding:0 20%;opacity:0;transition:opacity .4s}
 .rl-listo .h{font:700 calc(var(--W)*.075)/1 var(--tit);text-transform:uppercase;white-space:nowrap}
@@ -247,7 +247,7 @@ section{scroll-margin-top:64px}
 /* ---------- 3 · CARTA ---------- */
 .carta{background:var(--papel);padding:var(--aire) var(--pad)}
 .carta-mesa{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
-.momentos{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-x:contain;scrollbar-width:none;position:sticky;top:64px;z-index:5;background:var(--papel);padding:10px 0;margin:0 calc(var(--pad)*-1);padding-inline:var(--pad)}
+.momentos{scroll-padding-inline:var(--pad);display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-x:contain;scrollbar-width:none;position:sticky;top:64px;z-index:5;background:var(--papel);padding:10px 0;margin:0 calc(var(--pad)*-1);padding-inline:var(--pad)}
 .momentos::-webkit-scrollbar{display:none}
 .momento{flex:none;scroll-snap-align:start;min-height:44px;padding:0 14px;border:2px solid var(--tinta);background:var(--papel);font:700 18px/1 var(--tit);text-transform:uppercase;letter-spacing:.02em;display:inline-flex;align-items:center;gap:8px}
 .momento small{font:600 13px/1 var(--txt);letter-spacing:0}
@@ -351,7 +351,7 @@ section{scroll-margin-top:64px}
 /* ---------- 6 · LA PLAZA, secuencia ---------- */
 .secuencia{background:var(--masilla);padding:var(--aire) 0}
 .sec-pin{overflow:hidden}
-.sec-track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;padding:0 var(--pad);align-items:flex-end}
+.sec-track{scroll-padding-inline:var(--pad);display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;padding:0 var(--pad);align-items:flex-end}
 .sec-track::-webkit-scrollbar{display:none}
 .sec-intro{flex:none;width:min(84vw,420px);scroll-snap-align:start;display:flex;flex-direction:column;gap:16px;align-self:center}
 .sec-intro h2{font-size:clamp(46px,12vw,104px)}
@@ -471,3 +471,10 @@ html.pill-off .kit-demo-pill{opacity:0;pointer-events:none;transform:translateY(
 }
 
 .rl-info .nom,.rl-listo .d{max-width:100%}
+
+/* revisor: arrastre del reloj con mouse y selección */
+.rl-obj,.rl-obj *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.rl-obj img{-webkit-user-drag:none;pointer-events:none}
+.sec-hint .h-d{display:none}
+@media (min-width:1100px){.sec-hint .h-c{display:none}.sec-hint .h-d{display:inline}}
+.rl-listo .h+.d{margin-top:10px}
