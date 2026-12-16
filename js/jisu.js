@@ -117,9 +117,9 @@
         const dx = lr.left + lr.height * 1.12 / 2 - (rr.left + rr.width / 2);
         const dy = lr.top + lr.height / 2 - (rr.top + rr.height / 2);
         intro.style.setProperty('--vuelo', `translate(${dx}px,${dy}px) scale(${s}) rotate(360deg)`);
-        intro.classList.add('vuela', 'sale');
-        terminarIntro();
-        setTimeout(() => intro.remove(), celu ? 900 : 1100);
+        intro.classList.add('vuela');
+        // las baldosas se levantan cuando el reloj ya está llegando al logo
+        setTimeout(() => { intro.classList.add('sale'); terminarIntro(); setTimeout(() => intro.remove(), celu ? 900 : 1100); }, 300);
       }, 380);
     });
   } else { intro && intro.remove(); terminarIntro(); }
@@ -563,6 +563,7 @@
     else { gira.style.setProperty('--rot', '0deg'); setTimeout(() => gira.classList.remove('anima'), 640); if (moved < 8) { tocado = true; hint.style.opacity = 0; } }
   };
   obj.addEventListener('pointerup', soltar);
-  obj.addEventListener('pointercancel', soltar);
+  // si el navegador se queda con el gesto (scroll vertical con el dedo), el reloj vuelve a su lugar sin darse vuelta
+  obj.addEventListener('pointercancel', () => { if (!arr) return; arr = null; obj.style.cursor = ''; gira.classList.add('anima'); gira.style.setProperty('--rot', '0deg'); setTimeout(() => gira.classList.remove('anima'), 640); });
   obj.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); darVuelta(); } });
 })();
