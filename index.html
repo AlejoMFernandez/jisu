@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>JISU · Café de especialidad en Puerto Madero y Palermo</title>
+<meta name="description" content="Café de especialidad, brunch y almuerzo en Puerto Madero y Palermo Hollywood. Pedí tu café antes y pasalo a buscar sin hacer fila.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JISU">
+<meta property="og:title" content="JISU · Café de especialidad en Puerto Madero">
+<meta property="og:description" content="No hay mesas, hay plaza. Pedí tu café antes y pasalo a buscar.">
+<meta property="og:url" content="https://jisu.vercel.app/">
+<meta property="og:image" content="https://jisu.vercel.app/img/og.jpg?v=1">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="JISU: No hay mesas. Hay plaza. Puerto Madero y Palermo Hollywood">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://jisu.vercel.app/img/og.jpg?v=1">
+<meta name="theme-color" content="#E2DFC9">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/antonio-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/parkinsans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/plaza-720.webp" as="image" fetchpriority="high" media="(max-width: 767px)">
+<link rel="preload" href="img/plaza.webp" as="image" fetchpriority="high" media="(min-width: 768px)">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('con-intro');document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="css/fuentes.css?v=1">
+<link rel="stylesheet" href="kit/kit.css?v=1">
+<link rel="stylesheet" href="css/jisu.css?v=1">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="reloj" viewBox="0 0 100 90"><path d="M0 0H100L50 44ZM50 46L100 90H0Z"/></symbol></svg>
+
+<div class="intro" aria-hidden="true"><div class="intro-baldosas"></div>
+<div class="intro-reloj"><span class="t sup"></span><span class="t inf"></span><span class="a sup"></span><span class="a inf"></span><span class="ch"></span></div></div>
+
+<header class="barra">
+ <a class="logo" href="#top" aria-label="JISU, inicio"><img src="img/logo.svg" alt="JISU" width="160" height="37"></a>
+ <div class="barra-der">
+  <a class="btn" href="#pedir"><svg class="ico" aria-hidden="true"><use href="#reloj"/></svg><span>Pedí<span class="txt-largo"> antes</span></span></a>
+  <button class="b-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+ </div>
+</header>
+
+<nav class="menu" id="menu" hidden aria-label="Menú">
+ <button class="cerrar" type="button" aria-label="Cerrar menú">×</button>
+ <ul>
+  <li><a href="#pedir" style="--i:0">Pedí antes</a></li>
+  <li><a href="#carta" style="--i:1">La carta</a></li>
+  <li><a href="#brunch" style="--i:2">Brunch</a></li>
+  <li><a href="#almuerzo" style="--i:3">Al mediodía</a></li>
+  <li><a href="#plaza" style="--i:4">La plaza</a></li>
+  <li><a href="#puntos" style="--i:5">Puntos JISU</a></li>
+ </ul>
+ <p>Puerto Madero · Palermo Hollywood · <a href="https://www.instagram.com/jisu.fts/" target="_blank" rel="noopener">@jisu.fts</a></p>
+</nav>
+
+<main id="top">
+
+<!-- 1 · HERO: la plaza de baldosas -->
+<section class="plaza" aria-labelledby="h1">
+ <h1 id="h1"><span class="ln">No hay mesas.</span> <span class="ln">Hay plaza.</span></h1>
+ <div class="blq blq-banco" data-img="img/banco.webp" data-img-c="img/banco-720.webp" aria-hidden="true"><div class="fondo"></div></div>
+ <div class="blq blq-plaza" data-img="img/plaza.webp" data-img-c="img/plaza-720.webp" role="img" aria-label="El local de Puerto Madero: bancos de baldosas, un árbol y piedras blancas"><div class="fondo"></div></div>
+ <div class="blq blq-latte" data-img="img/latte.webp" data-img-c="img/latte-720.webp" aria-hidden="true"><div class="fondo"></div></div>
+ <div class="placa"><p>Café de especialidad, brunch y almuerzo en Puerto Madero y Palermo&nbsp;Hollywood. Pedilo antes y pasalo a buscar sin hacer fila.</p>
+  <div class="acc"><a class="btn" href="#pedir"><svg class="ico" aria-hidden="true"><use href="#reloj"/></svg><span>Pedí antes</span></a><a class="lnk" href="#carta">Ver la carta</a></div></div>
+</section>
+<script>(function(){var p=document.querySelector('.plaza'),w=p.clientWidth,c=w<768?13:w<1100?24:40,t=w/c,m=w<768?24:w<1100?20:19;p.style.setProperty('--t',t+'px');p.style.setProperty('--cols',c);p.style.setProperty('--rows',Math.max(m,Math.floor(innerHeight/t)));var a='data-img'+(w<768?'-c':'');p.querySelectorAll('.blq').forEach(function(b){b.firstChild.style.backgroundImage='url('+b.getAttribute(a)+')'})})()</script>
+
+<!-- 2 · EL RELOJ (WOW) -->
+<section class="reloj" id="pedir" aria-labelledby="h2r">
+ <header class="reloj-cab">
+  <div><p class="etq rv"><svg class="ico" aria-hidden="true"><use href="#reloj"/></svg> Pedido anticipado</p>
+  <h2 id="h2r" class="rv" style="--d:1">Pedilo antes.<br>Dale vuelta al reloj.</h2></div>
+  <p class="sub rv" style="--d:2">Elegí tu café, decinos en cuánto pasás y retiralo en el mostrador, sin esperar.</p>
+ </header>
+ <div class="reloj-mesa">
+  <ul class="fichas rv" style="--d:1" aria-label="Elegí tu café"></ul>
+  <div class="rl-obj rv" tabindex="0" role="group" aria-roledescription="reloj de arena" aria-label="Tu pedido. Arrastralo para darlo vuelta o usá el botón Dar vuelta.">
+   <div class="rl-gira">
+    <div class="rl-sup"><img class="rl-foto" alt="" width="720" height="720" decoding="async"><div class="rl-arena-sup"></div></div>
+    <div class="rl-inf"><div class="rl-arena-inf"></div><div class="rl-monton"></div>
+     <div class="rl-info" aria-live="polite"><span class="cat"></span><span class="nom"></span><span class="des"></span><span class="pre"></span></div>
+     <div class="rl-listo" aria-live="polite"><span class="h"></span><span class="d"></span><span class="d d2"></span></div></div>
+    <div class="rl-chorro"></div>
+   </div>
+   <p class="rl-hint"><svg class="ico" aria-hidden="true"><use href="#reloj"/></svg> Elegí tu café</p>
+  </div>
+  <div class="rl-tiempo rv" style="--d:2">
+   <p class="q" id="q-min">¿En cuánto pasás?</p>
+   <div class="chips" role="group" aria-labelledby="q-min">
+    <button class="chip" type="button" data-min="10" aria-pressed="false">10 min</button><button class="chip" type="button" data-min="15" aria-pressed="true">15 min</button><button class="chip" type="button" data-min="20" aria-pressed="false">20 min</button><button class="chip" type="button" data-min="30" aria-pressed="false">30 min</button>
+   </div>
+   <p class="rl-punto">Retirás en <button class="b-punto" type="button" aria-label="Cambiar el punto de retiro">Puerto Madero</button></p>
+   <div class="rl-acc"><button class="btn b-vuelta" type="button"><svg class="ico" aria-hidden="true"><use href="#reloj"/></svg><span>Dar vuelta</span></button><button class="lnk b-otro" type="button" hidden>Otro café</button></div>
+  </div>
+ </div>
+</section>
+
+<!-- 3 · LA CARTA -->
+<section class="carta" id="carta" aria-labelledby="h2c">
+ <header class="sec-cab">
+  <div><p class="etq rv"><svg class="ico" aria-hidden="true"><use href="#reloj"/></svg> La carta del mostrador</p>
+  <h2 id="h2c" class="rv" style="--d:1">Todo, para llevar.</h2></div>
+  <p class="sub rv" style="--d:2">Sumá lo que quieras y lo retirás listo en Puerto Madero o Palermo. Las bebidas de autor y los filtrados se eligen por tamaño.</p>
+ </header>
+ <div class="carta-mesa">
+  <div class="momentos" role="tablist" aria-label="Momentos de la carta"></div>
+  <div class="carta-paneles"></div>
+  <figure class="carta-foto" aria-hidden="true"><div class="cf-marco"><img alt="" width="560" height="560" decoding="async"></div><figcaption></figcaption></figure>
+ </div>
+ <div class="carta-pie">
+  <button class="lnk carta-prev" type="button">← Anterior</button>
+  <a class="lnk" href="carta/">Carta completa</a>
+  <button class="lnk carta-next" type="button">Siguiente →</button>
+ </div>
+ <div id="kit-carta" data-kit="carta" hidden></div>
+</section>
+
+<!-- 4 · BRUNCH -->
+<section class="brunch" id="brunch" aria-labelledby="h2b">
+ <header class="sec-cab">
+  <div><p class="etq rv"><svg class="ico" aria-hidden="true"><use href="#reloj"/></svg> Todos los días</p>
+  <h2 id="h2b" class="rv" style="--d:1">Brunch time.</h2></div>
+  <p class="sub rv" style="--d:2">Los dos incluyen un café clásico, jugo de naranja y un bowl dulce o salado.</p>
+ </header>
+ <div class="bandejas">
+  <article class="bandeja">
+   <div class="blq blq-foto" data-img="img/brunch-slow.webp" role="img" aria-label="Slow morning: avocado toast, bowl dulce, jugo de naranja y latte"><div class="fondo"></div></div>
+   <div class="bandeja-txt">
+    <h3>“Slow morning”</h3>
+    <p>Avo toast con huevo poché y frutas de estación.</p>
+    <ul class="incluye"><li>Café clásico</li><li>Jugo de naranja</li><li>Bowl dulce o salado</li></ul>
+    <div class="bandeja-pie"><span class="precio" data-precio="slow-morning">$23.000</span><div class="kit-qty" data-kit-qty="slow-morning"></div></div>
+   </div>
+  </article>
+  <article class="bandeja">
+   <div class="blq blq-foto" data-img="img/brunch-salado.webp" role="img" aria-label="Salado y querendón: chipa prensado, bowl salado, jugo de naranja y latte"><div class="fondo"></div></div>
+   <div class="bandeja-txt">
+    <h3>“Salado y querendón”</h3>
+    <p>Chipa prensado de jamón y queso con frutas de estación.</p>
+    <ul class="incluye"><li>Café clásico</li><li>Jugo de naranja</li><li>Bowl dulce o salado</li></ul>
+    <div class="bandeja-pie"><span class="precio" data-precio="salado-y-querendon">$23.000</span><div class="kit-qty" data-kit-qty="salado-y-querendon"></div></div>
+   </div>
+  </article>
+ </div>
+</section>
+
+<!-- 5 · AL MEDIODÍA -->
+<section class="mediodia" id="almuerzo" aria-labelledby="h2m">
+ <header class="sec-cab">
+  <div><p class="etq rv"><svg class="ico" aria-hidden="true"><use href="#reloj"/></svg> De 12 a 16</p>
+  <h2 id="h2m" class="rv" style="--d:1">Al mediodía.</h2></div>
+  <div class="office rv" style="--d:2"><div><b>Menú Office</b><span>Plato del día + jugo + café clásico</span></div><span class="precio" data-precio="menu-office">$27.000</span><div class="kit-qty" data-kit-qty="menu-office"></div></div>
+ </header>
+ <div class="fila-wrap rv">
+  <div class="fila" tabindex="0" aria-label="Platos del mediodía, deslizá para ver más"></div>
+  <div class="fila-nav"><button class="flecha f-prev" type="button" aria-label="Anteriores">←</button><button class="flecha f-next" type="button" aria-label="Siguientes">→</button></div>
+ </div>
+</section>
+
+<!-- 6 · LA PLAZA (secuencia) -->
+<section class="secuencia" id="plaza" aria-labelledby="h2p">
+ <div class="sec-pin">
+  <div class="sec-track">
+   <div class="sec-intro">
+    <p class="etq"><svg class="ico" aria-hidden="true"><use href="#reloj"/></svg> Puerto Madero</p>
+    <h2 id="h2p">Sin mesas.<br>Sin sillas.</h2>
+    <p>El local de Puerto Madero lo diseñó el arquitecto Tomás Mielnikowicz como una plaza: bancos de baldosas, canteros y piedras blancas. Salió en ArchDaily y en La Nación, y es uno de los cafés más fotografiados de Buenos Aires.</p>
+    <p class="sec-hint">Seguí bajando →</p>
+   </div>
+   <figure class="sec-foto"><div class="blq blq-foto" data-img="img/l-mesa.webp"><div class="fondo"></div></div><figcaption>La mesa blanca y las plantas</figcaption></figure>
+   <figure class="sec-foto alta"><div class="blq blq-foto" data-img="img/l-aros.webp"><div class="fondo"></div></div><figcaption>Los aros de luz sobre la barra</figcaption></figure>
+   <figure class="sec-foto"><div class="blq blq-foto" data-img="img/l-sombras.webp"><div class="fondo"></div></div><figcaption>Bancos de baldosa al sol</figcaption></figure>
+   <figure class="sec-foto alta"><div class="blq blq-foto" data-img="img/l-lamparas.webp"><div class="fondo"></div></div><figcaption>El mostrador</figcaption></figure>
+   <figure class="sec-foto"><div class="blq blq-foto" data-img="img/l-cartel.webp"><div class="fondo"></div></div><figcaption>El reloj de arena en la puerta</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<!-- 7 · CAFÉ EN GRANO -->
+<section class="grano" id="grano" aria-labelledby="h2g">
+ <div class="blq blq-foto grano-foto" data-img="img/grano.webp" role="img" aria-label="La bolsa de café Stand Alone de JISU"><div class="fondo"></div></div>
+ <div class="grano-txt">
+  <p class="etq rv"><svg class="ico" aria-hidden="true"><use href="#reloj"/></svg> Café en grano</p>
+  <h2 id="h2g" class="rv" style="--d:1">Llevate JISU a casa.</h2>
+  <p class="rv" style="--d:2">El café de la barra, en bolsa de ¼ kg. Lo pedís con tu café y te lo molemos para tu cafetera: en grano, para filtro o para espresso.</p>
+  <div class="grano-pie rv" style="--d:3"><span class="etiqueta">¼ kg</span><span class="precio">Precio a confirmar</span><a class="btn" href="https://wa.me/5491164525835?text=Hola%20JISU!%20Quiero%20una%20bolsa%20de%20caf%C3%A9%20Stand%20Alone%20de%20%C2%BC%20kg." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#reloj"/></svg><span>Consultar</span></a></div>
+ </div>
+</section>
+
+<!-- 8 · PUNTOS JISU -->
+<section class="puntos" id="puntos" aria-labelledby="h2l">
+ <div class="puntos-txt">
+  <p class="etq rv"><svg class="ico" aria-hidden="true"><use href="#reloj"/></svg> Puntos JISU</p>
+  <h2 id="h2l" class="rv" style="--d:1">Dónde pasás a buscarlo.</h2>
+  <div class="sedes"></div>
+ </div>
+ <div class="mapa" data-kit-mapa data-lat="-34.5990909" data-lng="-58.3644286" data-zoom="16" data-nombre="JISU Puerto Madero" data-direccion="Mariquita Sánchez de Thompson 367, Puerto Madero" data-filtro="grayscale(1) contrast(.95) brightness(1.04)" data-globo-alto="58">
+  <template data-kit-mapa-pin><div class="mapa-pin"><svg aria-hidden="true"><use href="#reloj"/></svg></div></template>
+ </div>
+</section>
+
+</main>
+
+<div class="banda" aria-hidden="true"><div><span><svg class="ico"><use href="#reloj"/></svg> Fuel the soul <svg class="ico"><use href="#reloj"/></svg> Fuel the soul <svg class="ico"><use href="#reloj"/></svg> Fuel the soul <svg class="ico"><use href="#reloj"/></svg> Fuel the soul</span><span><svg class="ico"><use href="#reloj"/></svg> Fuel the soul <svg class="ico"><use href="#reloj"/></svg> Fuel the soul <svg class="ico"><use href="#reloj"/></svg> Fuel the soul <svg class="ico"><use href="#reloj"/></svg> Fuel the soul</span></div></div>
+<footer class="pie">
+ <div class="pie-a"><img src="img/logo-claro.svg" alt="JISU" width="150" height="35" loading="lazy"><p>Café de especialidad · brunch · almuerzo</p></div>
+ <div class="pie-b"><p>Puerto Madero · Mariquita Sánchez de Thompson 367</p><p>Palermo Hollywood · El Salvador 6083</p></div>
+ <div class="pie-c"><a href="https://www.instagram.com/jisu.fts/" target="_blank" rel="noopener">Instagram @jisu.fts</a><a href="carta/">Carta</a><a href="admin/">Panel del local</a></div>
+ <p class="credito">Sitio desarrollado por <a href="https://alejomfernandez.com.ar" target="_blank" rel="noopener">Alejo Martín Fernández</a></p>
+</footer>
+
+<div class="calib" id="calib" hidden role="dialog" aria-modal="true" aria-labelledby="calib-t">
+ <div class="calib-caja">
+  <button class="calib-x" type="button" aria-label="Cerrar">×</button>
+  <div class="calib-cab"><img class="calib-foto" alt="" width="96" height="96"><div><h3 id="calib-t"></h3><p class="calib-d"></p></div></div>
+  <div class="calib-grupos"></div>
+  <div class="calib-pie"><span class="calib-total"></span><button class="btn calib-ok" type="button"><svg class="ico" aria-hidden="true"><use href="#reloj"/></svg><span>Sumar al pedido</span></button></div>
+ </div>
+</div>
+<div class="toast" role="status"></div>
+
+<script src="js/jisu.js?v=1" defer></script>
+<script type="module">
+ import { initKit } from './kit/kit.js?v=1';
+ const ico = '<svg viewBox="0 0 100 90" aria-hidden="true"><path d="M0 0H100L50 44ZM50 46L100 90H0Z" fill="currentColor"/></svg>';
+ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+ const kit = await initKit({
+  config: 'cliente.json',
+  carta: {
+   itemClass: 'item',
+   etiquetas: { nuevo: { label: 'New' }, veggie: { label: 'Veggie' }, picante: { label: 'Picante' } },
+   template: (p, ctx) => {
+    const vs = (p.variantes || []).filter(v => v && v.precio != null);
+    const pre = vs.length ? vs.map(v => `<span>${esc(v.nombre)} ${ctx.money(v.precio)}</span>`).join('') : (ctx.money(p.precio) ?? 'Consultar');
+    const tags = (p.etiquetas || []).map(t => t === 'nuevo' ? '<span class="tag-new">New</span>' : ctx.etiquetaHTML(t)).join('');
+    return `${p.foto ? `<img class="item-mini" src="${esc(ctx.asset(p.foto))}" alt="" width="64" height="64" loading="lazy" decoding="async">` : ''}
+     <div class="item-cuerpo"><h4 class="item-nom">${esc(p.nombre)}${p.foto ? '<i class="punto" aria-hidden="true"></i>' : ''} ${tags}</h4>
+     ${p.descripcion ? `<p class="item-des">${esc(p.descripcion)}</p>` : ''}</div>
+     <span class="item-pre">${pre}</span>
+     ${ctx.carrito && ctx.pedible(p) ? `<div class="kit-qty" data-kit-qty="${esc(p.id)}"></div>` : '<span class="item-qty-vacio"></span>'}`;
+   }
+  },
+  carrito: { label: 'Tu pedido', icono: ico },
+  imagenes: { lqip: 'img/lqip.json' },
+  badge: true,
+ });
+ window.__kit = kit;
+ document.dispatchEvent(new CustomEvent('jisu:kit', { detail: kit }));
+</script>
+</body>
+</html>

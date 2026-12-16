@@ -1,0 +1,1309 @@
+{
+ "$schema": "./docs/cliente.schema.json",
+ "id": "jisu",
+ "nombre": "JISU",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "demoVersion": 1,
+ "whatsapp": "5491164525835",
+ "instagram": "jisu.fts",
+ "prefijoPedido": "JS",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo.svg",
+  "logoPanel": "img/logo-claro.svg",
+  "logoClaro": "img/logo-claro.svg",
+  "isotipo": "img/reloj.svg",
+  "favicon": "img/favicon.svg",
+  "colores": {
+   "fondo": "#E2DFC9",
+   "superficie": "#F2F0E6",
+   "texto": "#221F20",
+   "primario": "#221F20",
+   "sobrePrimario": "#E2DFC9",
+   "acento": "#C8A27C",
+   "sobreAcento": "#221F20",
+   "borde": "#BDBAB3",
+   "suave": "#5E5B53"
+  },
+  "fuentes": {
+   "titulos": "'Antonio', 'Arial Narrow', sans-serif",
+   "texto": "'Parkinsans', system-ui, sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "recta",
+   "sombra": "ninguna",
+   "borde": "2px",
+   "mayusculas": true
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": false,
+  "admin": true,
+  "cartaQR": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "mar": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "mie": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "jue": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "vie": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "sab": [
+   [
+    "08:30",
+    "20:00"
+   ]
+  ],
+  "dom": [
+   [
+    "08:30",
+    "20:00"
+   ]
+  ]
+ },
+ "sucursales": [
+  {
+   "id": "madero",
+   "nombre": "Puerto Madero",
+   "direccion": "Mariquita Sánchez de Thompson 367",
+   "barrio": "Puerto Madero",
+   "whatsapp": "5491164525835",
+   "horarios": {
+    "lun": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "mar": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "mie": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "jue": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "vie": [
+     [
+      "08:00",
+      "20:00"
+     ]
+    ],
+    "sab": [
+     [
+      "08:30",
+      "20:00"
+     ]
+    ],
+    "dom": [
+     [
+      "08:30",
+      "20:00"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "palermo",
+   "nombre": "Palermo Hollywood",
+   "direccion": "El Salvador 6083",
+   "barrio": "Palermo Hollywood",
+   "whatsapp": "",
+   "horarios": {
+    "lun": [
+     [
+      "12:30",
+      "20:00"
+     ]
+    ],
+    "mar": [
+     [
+      "12:30",
+      "20:00"
+     ]
+    ],
+    "mie": [
+     [
+      "12:30",
+      "20:00"
+     ]
+    ],
+    "jue": [
+     [
+      "12:30",
+      "20:00"
+     ]
+    ],
+    "vie": [
+     [
+      "12:30",
+      "20:00"
+     ]
+    ],
+    "sab": [],
+    "dom": []
+   }
+  }
+ ],
+ "pedidos": {
+  "salidas": [
+   "mercadopago",
+   "whatsapp"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "retiroHoy": {
+   "cadaMin": 5,
+   "prepMin": 10,
+   "asap": true,
+   "diasAdelante": 3
+  }
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  }
+ },
+ "cartaQR": {
+  "estilo": "marca",
+  "textos": {
+   "titulo": "Nuestra carta"
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "cafe-clasico",
+    "nombre": "Café clásico"
+   },
+   {
+    "id": "te-matcha",
+    "nombre": "Té y matcha"
+   },
+   {
+    "id": "autor",
+    "nombre": "Bebidas de autor"
+   },
+   {
+    "id": "filtrados",
+    "nombre": "Filtrados"
+   },
+   {
+    "id": "frios",
+    "nombre": "Fríos · 16 oz"
+   },
+   {
+    "id": "manana",
+    "nombre": "De mañana y tarde"
+   },
+   {
+    "id": "brunch",
+    "nombre": "Brunch"
+   },
+   {
+    "id": "combos",
+    "nombre": "Combos"
+   },
+   {
+    "id": "almuerzo",
+    "nombre": "Almuerzos"
+   },
+   {
+    "id": "wraps",
+    "nombre": "Wraps"
+   },
+   {
+    "id": "poke",
+    "nombre": "Poke"
+   },
+   {
+    "id": "sandwiches",
+    "nombre": "Sándwiches"
+   },
+   {
+    "id": "ensaladas",
+    "nombre": "Ensaladas"
+   },
+   {
+    "id": "panaderia",
+    "nombre": "Medialunas y chipá"
+   },
+   {
+    "id": "dulces",
+    "nombre": "Dulces"
+   },
+   {
+    "id": "jugos",
+    "nombre": "Jugos"
+   },
+   {
+    "id": "bebidas",
+    "nombre": "Aguas y gaseosas"
+   },
+   {
+    "id": "grano",
+    "nombre": "Café en grano"
+   }
+  ],
+  "productos": [
+   {
+    "id": "cortado",
+    "categoria": "cafe-clasico",
+    "nombre": "Cortado",
+    "descripcion": "Café con leche chico e intenso.",
+    "precio": 6000,
+    "foto": "img/p/cortado.webp",
+    "adicionales": [
+     {
+      "id": "almendras",
+      "nombre": "Leche de almendras",
+      "precio": 2000
+     },
+     {
+      "id": "avena",
+      "nombre": "Leche de avena",
+      "precio": 2000
+     },
+     {
+      "id": "shot",
+      "nombre": "Extra shot",
+      "precio": 2500
+     }
+    ]
+   },
+   {
+    "id": "capuccino",
+    "categoria": "cafe-clasico",
+    "nombre": "Capuccino",
+    "descripcion": "Café con leche mediano.",
+    "precio": 6900,
+    "foto": "img/p/capuccino.webp",
+    "adicionales": [
+     {
+      "id": "almendras",
+      "nombre": "Leche de almendras",
+      "precio": 2000
+     },
+     {
+      "id": "avena",
+      "nombre": "Leche de avena",
+      "precio": 2000
+     },
+     {
+      "id": "shot",
+      "nombre": "Extra shot",
+      "precio": 2500
+     }
+    ]
+   },
+   {
+    "id": "flat-white",
+    "categoria": "cafe-clasico",
+    "nombre": "Flat white",
+    "descripcion": "Café con leche mediano e intenso. Frío o caliente.",
+    "precio": 7300,
+    "foto": "img/p/flat-white.webp",
+    "adicionales": [
+     {
+      "id": "almendras",
+      "nombre": "Leche de almendras",
+      "precio": 2000
+     },
+     {
+      "id": "avena",
+      "nombre": "Leche de avena",
+      "precio": 2000
+     },
+     {
+      "id": "shot",
+      "nombre": "Extra shot",
+      "precio": 2500
+     }
+    ],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "latte",
+    "categoria": "cafe-clasico",
+    "nombre": "Latte",
+    "descripcion": "Café con leche grande y suave. Frío o caliente.",
+    "precio": 7500,
+    "foto": "img/p/latte.webp",
+    "adicionales": [
+     {
+      "id": "almendras",
+      "nombre": "Leche de almendras",
+      "precio": 2000
+     },
+     {
+      "id": "avena",
+      "nombre": "Leche de avena",
+      "precio": 2000
+     },
+     {
+      "id": "shot",
+      "nombre": "Extra shot",
+      "precio": 2500
+     }
+    ],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "doppio",
+    "categoria": "cafe-clasico",
+    "nombre": "Doppio",
+    "descripcion": "Café solo, chico e intenso.",
+    "precio": 5000,
+    "foto": "img/p/doppio.webp",
+    "adicionales": [
+     {
+      "id": "shot",
+      "nombre": "Extra shot",
+      "precio": 2500
+     }
+    ]
+   },
+   {
+    "id": "americano",
+    "categoria": "cafe-clasico",
+    "nombre": "Americano",
+    "descripcion": "Café solo, mediano y suave. Frío o caliente.",
+    "precio": 5000,
+    "foto": "img/p/americano.webp",
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "te",
+    "categoria": "te-matcha",
+    "nombre": "Té",
+    "descripcion": "Verde, blanco, negro o chai latte.",
+    "precio": 7700,
+    "foto": "img/p/te.webp",
+    "opciones": [
+     {
+      "id": "te",
+      "nombre": "Té",
+      "valores": [
+       {
+        "id": "verde",
+        "nombre": "Verde"
+       },
+       {
+        "id": "blanco",
+        "nombre": "Blanco"
+       },
+       {
+        "id": "negro",
+        "nombre": "Negro"
+       },
+       {
+        "id": "chai",
+        "nombre": "Chai latte"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "matcha-latte",
+    "categoria": "te-matcha",
+    "nombre": "Matcha latte",
+    "precio": 8000,
+    "foto": "img/p/matcha-latte.webp",
+    "adicionales": [
+     {
+      "id": "almendras",
+      "nombre": "Leche de almendras",
+      "precio": 2000
+     },
+     {
+      "id": "avena",
+      "nombre": "Leche de avena",
+      "precio": 2000
+     }
+    ]
+   },
+   {
+    "id": "miau",
+    "categoria": "autor",
+    "nombre": "Miau",
+    "descripcion": "Café con leche y almíbar de vainilla especiado. Frío o caliente.",
+    "precio": null,
+    "foto": "img/p/miau.webp",
+    "variantes": [
+     {
+      "id": "8",
+      "nombre": "8 oz",
+      "precio": 7000
+     },
+     {
+      "id": "12",
+      "nombre": "12 oz",
+      "precio": 8000
+     }
+    ],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "moca",
+    "categoria": "autor",
+    "nombre": "Moca",
+    "descripcion": "Café con leche y salsa de chocolate intenso. Frío o caliente.",
+    "precio": null,
+    "variantes": [
+     {
+      "id": "8",
+      "nombre": "8 oz",
+      "precio": 7000
+     },
+     {
+      "id": "12",
+      "nombre": "12 oz",
+      "precio": 8000
+     }
+    ],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "salted-caramel",
+    "categoria": "autor",
+    "nombre": "Salted caramel",
+    "descripcion": "Café con leche y salsa de caramelo salado. Frío o caliente.",
+    "precio": null,
+    "variantes": [
+     {
+      "id": "8",
+      "nombre": "8 oz",
+      "precio": 7000
+     },
+     {
+      "id": "12",
+      "nombre": "12 oz",
+      "precio": 8000
+     }
+    ],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "choco-spyci",
+    "categoria": "autor",
+    "nombre": "Choco Spyci",
+    "descripcion": "Café con leche y salsa de chocolate picante.",
+    "precio": null,
+    "etiquetas": [
+     "nuevo",
+     "picante"
+    ],
+    "variantes": [
+     {
+      "id": "8",
+      "nombre": "8 oz",
+      "precio": 7000
+     },
+     {
+      "id": "12",
+      "nombre": "12 oz",
+      "precio": 8000
+     }
+    ],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "origami",
+    "categoria": "filtrados",
+    "nombre": "Origami",
+    "descripcion": "Filtrado con café de Caranavi, Bolivia.",
+    "precio": null,
+    "foto": "img/p/origami.webp",
+    "variantes": [
+     {
+      "id": "1",
+      "nombre": "1 taza",
+      "precio": 9000
+     },
+     {
+      "id": "2",
+      "nombre": "2 tazas",
+      "precio": 14000
+     }
+    ]
+   },
+   {
+    "id": "aerocano",
+    "categoria": "frios",
+    "nombre": "Aerocano",
+    "precio": 9200,
+    "foto": "img/p/aerocano.webp"
+   },
+   {
+    "id": "espresso-tonic",
+    "categoria": "frios",
+    "nombre": "Espresso tonic",
+    "precio": 9200,
+    "foto": "img/p/espresso-tonic.webp"
+   },
+   {
+    "id": "iced-strawberry-matcha",
+    "categoria": "frios",
+    "nombre": "Iced strawberry matcha",
+    "descripcion": "Matcha clásico frío y salsa de frutilla.",
+    "precio": 9200,
+    "foto": "img/p/iced-strawberry-matcha.webp"
+   },
+   {
+    "id": "bowl-dulce",
+    "categoria": "manana",
+    "nombre": "Bowl dulce de temporada",
+    "descripcion": "Yogur con toque cítrico, granola, mermelada de higos, nuez pecán y salsa de dátiles.",
+    "precio": 19000,
+    "etiquetas": [
+     "nuevo"
+    ],
+    "foto": "img/p/bowl-dulce.webp"
+   },
+   {
+    "id": "bowl-salado",
+    "categoria": "manana",
+    "nombre": "Bowl salado",
+    "descripcion": "Huevos revueltos, panceta, tomates cherry, rúcula y pan de masa madre.",
+    "precio": 16000,
+    "foto": "img/p/bowl-salado.webp",
+    "adicionales": [
+     {
+      "id": "pesca",
+      "nombre": "Pesca",
+      "precio": 7000
+     },
+     {
+      "id": "pollo",
+      "nombre": "Pollo",
+      "precio": 4000
+     },
+     {
+      "id": "palta",
+      "nombre": "Palta",
+      "precio": 2000
+     },
+     {
+      "id": "huevo",
+      "nombre": "Huevo",
+      "precio": 1000
+     },
+     {
+      "id": "tofu",
+      "nombre": "Tofu ahumado",
+      "precio": 3000
+     }
+    ]
+   },
+   {
+    "id": "breakfast-burrito",
+    "categoria": "manana",
+    "nombre": "Breakfast burrito",
+    "descripcion": "Huevos revueltos, panceta, queso crema con ciboulette y palta.",
+    "precio": 17000,
+    "adicionales": [
+     {
+      "id": "pesca",
+      "nombre": "Pesca",
+      "precio": 7000
+     },
+     {
+      "id": "pollo",
+      "nombre": "Pollo",
+      "precio": 4000
+     },
+     {
+      "id": "palta",
+      "nombre": "Palta",
+      "precio": 2000
+     },
+     {
+      "id": "huevo",
+      "nombre": "Huevo",
+      "precio": 1000
+     },
+     {
+      "id": "tofu",
+      "nombre": "Tofu ahumado",
+      "precio": 3000
+     }
+    ]
+   },
+   {
+    "id": "pancakes",
+    "categoria": "manana",
+    "nombre": "Pancakes",
+    "descripcion": "Pancakes de avena, frutas de estación y miel.",
+    "precio": 17000,
+    "foto": "img/p/pancakes.webp"
+   },
+   {
+    "id": "avocado-toast",
+    "categoria": "manana",
+    "nombre": "Avocado toast",
+    "descripcion": "Huevo poché, zanahoria caramelizada, tomate cherry, mix de semillas y palta.",
+    "precio": 16000,
+    "foto": "img/p/avocado-toast.webp",
+    "adicionales": [
+     {
+      "id": "pesca",
+      "nombre": "Pesca",
+      "precio": 7000
+     },
+     {
+      "id": "pollo",
+      "nombre": "Pollo",
+      "precio": 4000
+     },
+     {
+      "id": "palta",
+      "nombre": "Palta",
+      "precio": 2000
+     },
+     {
+      "id": "huevo",
+      "nombre": "Huevo",
+      "precio": 1000
+     },
+     {
+      "id": "tofu",
+      "nombre": "Tofu ahumado",
+      "precio": 3000
+     }
+    ]
+   },
+   {
+    "id": "tostado-ahumado",
+    "categoria": "manana",
+    "nombre": "Tostado ahumado",
+    "descripcion": "Tostado de lomito y queso ahumado.",
+    "precio": 14000,
+    "foto": "img/p/tostado-ahumado.webp"
+   },
+   {
+    "id": "yogur-granola",
+    "categoria": "manana",
+    "nombre": "Yogur con granola",
+    "descripcion": "Yogur de búfala, granola y mermelada.",
+    "precio": 12000,
+    "foto": "img/p/yogur-granola.webp"
+   },
+   {
+    "id": "slow-morning",
+    "categoria": "brunch",
+    "nombre": "Slow morning",
+    "descripcion": "Avo toast + frutas de estación. Incluye café clásico, jugo de naranja y bowl dulce o salado.",
+    "precio": 23000,
+    "foto": "img/p/slow-morning.webp",
+    "opciones": [
+     {
+      "id": "bowl",
+      "nombre": "Bowl",
+      "valores": [
+       {
+        "id": "dulce",
+        "nombre": "Bowl dulce"
+       },
+       {
+        "id": "salado",
+        "nombre": "Bowl salado"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "salado-y-querendon",
+    "categoria": "brunch",
+    "nombre": "Salado y querendón",
+    "descripcion": "Chipa prensado + frutas de estación. Incluye café clásico, jugo de naranja y bowl dulce o salado.",
+    "precio": 23000,
+    "foto": "img/p/salado-y-querendon.webp",
+    "opciones": [
+     {
+      "id": "bowl",
+      "nombre": "Bowl",
+      "valores": [
+       {
+        "id": "dulce",
+        "nombre": "Bowl dulce"
+       },
+       {
+        "id": "salado",
+        "nombre": "Bowl salado"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "combo-clasico",
+    "categoria": "combos",
+    "nombre": "Clásico por favor!",
+    "descripcion": "Café clásico + 1 medialuna o 1 chipa provolone.",
+    "precio": 10000,
+    "foto": "img/p/combo-clasico.webp",
+    "opciones": [
+     {
+      "id": "con",
+      "nombre": "Con",
+      "valores": [
+       {
+        "id": "medialuna",
+        "nombre": "Medialuna"
+       },
+       {
+        "id": "chipa",
+        "nombre": "Chipa provolone"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "combo-para-2",
+    "categoria": "combos",
+    "nombre": "Clásico para 2!",
+    "descripcion": "2 cafés clásicos + 2 medialunas o 2 chipa provolone.",
+    "precio": 16000,
+    "foto": "img/p/combo-para-2.webp",
+    "opciones": [
+     {
+      "id": "con",
+      "nombre": "Con",
+      "valores": [
+       {
+        "id": "medialunas",
+        "nombre": "Medialunas"
+       },
+       {
+        "id": "chipas",
+        "nombre": "Chipa provolone"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "risotto",
+    "categoria": "almuerzo",
+    "nombre": "Risotto de hongos",
+    "descripcion": "Arroz carnaroli, portobello, hongos de pino y tuile de queso parmesano.",
+    "precio": 25000,
+    "etiquetas": [
+     "nuevo"
+    ],
+    "foto": "img/p/risotto.webp"
+   },
+   {
+    "id": "menu-office",
+    "categoria": "almuerzo",
+    "nombre": "Menú Office",
+    "descripcion": "Un plato que rota cada día de la semana + vaso de jugo + café clásico.",
+    "precio": 27000
+   },
+   {
+    "id": "wrap-pulled-pork",
+    "categoria": "wraps",
+    "nombre": "Pulled pork",
+    "descripcion": "Cerdo desmechado, reducción de arándanos, queso crema con ciboulette, nueces y queso tybo. Con papas crocantes.",
+    "precio": 24000,
+    "foto": "img/p/wrap-pulled-pork.webp"
+   },
+   {
+    "id": "wrap-vegetariano",
+    "categoria": "wraps",
+    "nombre": "Vegetariano",
+    "descripcion": "Portobellos asados, zanahoria caramelizada, espinaca fresca y palta. Con papas crocantes.",
+    "precio": 22000,
+    "etiquetas": [
+     "veggie"
+    ],
+    "foto": "img/p/wrap-vegetariano.webp"
+   },
+   {
+    "id": "wrap-pollo",
+    "categoria": "wraps",
+    "nombre": "Pollo",
+    "descripcion": "Pollo desmechado, lactonesa de morrón, lechuga, manzana verde y morrón asado. Con papas crocantes.",
+    "precio": 23000,
+    "foto": "img/p/wrap-pollo.webp"
+   },
+   {
+    "id": "poke-primavera-andina",
+    "categoria": "poke",
+    "nombre": "Primavera andina",
+    "descripcion": "Trucha ahumada, arroz sushi, palta, mango y zanahoria caramelizados, pickles de pepino.",
+    "precio": 25000,
+    "foto": "img/p/poke-primavera-andina.webp"
+   },
+   {
+    "id": "roast-beef",
+    "categoria": "sandwiches",
+    "nombre": "Roast beef",
+    "descripcion": "Roast beef desmechado, cebolla caramelizada, coleslaw, pan de hamburguesa. Con papas crocantes.",
+    "precio": 23000,
+    "foto": "img/p/roast-beef.webp"
+   },
+   {
+    "id": "ciabatta-vegetariana",
+    "categoria": "sandwiches",
+    "nombre": "Ciabatta vegetariana",
+    "descripcion": "Pan de ciabatta, rúcula, pesto de albahaca, cherrys asados y hongos asados.",
+    "precio": 22000,
+    "etiquetas": [
+     "nuevo",
+     "veggie"
+    ],
+    "foto": "img/p/ciabatta-vegetariana.webp"
+   },
+   {
+    "id": "pollo-spicy",
+    "categoria": "sandwiches",
+    "nombre": "Pollo spicy",
+    "descripcion": "Pollo a la naranja, cherrys asados, rúcula, aderezo picante de mango, pan de hamburguesa. Con papas crocantes.",
+    "precio": 23000,
+    "etiquetas": [
+     "nuevo",
+     "picante"
+    ],
+    "foto": "img/p/pollo-spicy.webp"
+   },
+   {
+    "id": "caesar",
+    "categoria": "ensaladas",
+    "nombre": "Caesar",
+    "descripcion": "Lechuga francesa, rúcula, pollo rebozado, queso cremoso, croutons, parmesano y aderezo caesar.",
+    "precio": 22000,
+    "etiquetas": [
+     "nuevo"
+    ],
+    "foto": "img/p/caesar.webp"
+   },
+   {
+    "id": "salmon",
+    "categoria": "ensaladas",
+    "nombre": "Salmón",
+    "descripcion": "Mix de verdes, roquefort, mango caramelizado, cherrys, nueces, aceto, miel y salmón.",
+    "precio": 26000,
+    "foto": "img/p/salmon.webp"
+   },
+   {
+    "id": "canele",
+    "categoria": "panaderia",
+    "nombre": "Canelé",
+    "precio": 4500
+   },
+   {
+    "id": "medialuna",
+    "categoria": "panaderia",
+    "nombre": "Medialuna",
+    "precio": 5000,
+    "foto": "img/p/medialuna.webp"
+   },
+   {
+    "id": "medialuna-prensada",
+    "categoria": "panaderia",
+    "nombre": "Medialuna prensada",
+    "descripcion": "Jamón y queso.",
+    "precio": 8500,
+    "foto": "img/p/medialuna-prensada.webp"
+   },
+   {
+    "id": "chipa-provolone",
+    "categoria": "panaderia",
+    "nombre": "Chipa provolone",
+    "precio": 5000
+   },
+   {
+    "id": "chipa-prensado",
+    "categoria": "panaderia",
+    "nombre": "Chipa prensado",
+    "descripcion": "Jamón y queso, o tomate y queso.",
+    "precio": 8500,
+    "foto": "img/p/chipa-prensado.webp",
+    "opciones": [
+     {
+      "id": "con",
+      "nombre": "Con",
+      "valores": [
+       {
+        "id": "jyq",
+        "nombre": "Jamón y queso"
+       },
+       {
+        "id": "tyq",
+        "nombre": "Tomate y queso"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "scon-queso",
+    "categoria": "panaderia",
+    "nombre": "Scon de queso",
+    "precio": 9000
+   },
+   {
+    "id": "alfajor-nuez",
+    "categoria": "dulces",
+    "nombre": "Alfajor de nuez pecán",
+    "precio": 5500,
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "ny-cookie",
+    "categoria": "dulces",
+    "nombre": "NY cookie chocolate y maní",
+    "precio": 8000,
+    "foto": "img/p/ny-cookie.webp"
+   },
+   {
+    "id": "pepa-pistacho",
+    "categoria": "dulces",
+    "nombre": "Pepa de pistacho",
+    "precio": 6500
+   },
+   {
+    "id": "cookie-clasica",
+    "categoria": "dulces",
+    "nombre": "Cookie clásica",
+    "precio": 7000,
+    "etiquetas": [
+     "nuevo"
+    ]
+   },
+   {
+    "id": "pain-au-chocolat",
+    "categoria": "panaderia",
+    "nombre": "Pain au chocolat",
+    "precio": 9500
+   },
+   {
+    "id": "cheesecake",
+    "categoria": "dulces",
+    "nombre": "Cheesecake",
+    "descripcion": "Frutos rojos, pistacho o caramelo salado.",
+    "precio": 14000,
+    "opciones": [
+     {
+      "id": "sabor",
+      "nombre": "Sabor",
+      "valores": [
+       {
+        "id": "frutos",
+        "nombre": "Frutos rojos"
+       },
+       {
+        "id": "pistacho",
+        "nombre": "Pistacho"
+       },
+       {
+        "id": "caramelo",
+        "nombre": "Caramelo salado"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "alfajor",
+    "categoria": "dulces",
+    "nombre": "Alfajor",
+    "precio": 4500
+   },
+   {
+    "id": "cuadrado",
+    "categoria": "dulces",
+    "nombre": "Cuadrado",
+    "descripcion": "Pastafrola o brownie.",
+    "precio": 6500,
+    "foto": "img/p/cuadrado.webp",
+    "opciones": [
+     {
+      "id": "sabor",
+      "nombre": "Sabor",
+      "valores": [
+       {
+        "id": "pastafrola",
+        "nombre": "Pastafrola"
+       },
+       {
+        "id": "brownie",
+        "nombre": "Brownie"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "jugos",
+    "categoria": "jugos",
+    "nombre": "Jugo",
+    "descripcion": "Naranja y mango, exprimido de naranja, pomelada con frutilla o limonada clásica.",
+    "precio": 7700,
+    "foto": "img/p/jugos.webp",
+    "opciones": [
+     {
+      "id": "jugo",
+      "nombre": "Jugo",
+      "valores": [
+       {
+        "id": "naranja-mango",
+        "nombre": "Naranja y mango"
+       },
+       {
+        "id": "naranja",
+        "nombre": "Exprimido de naranja"
+       },
+       {
+        "id": "pomelada",
+        "nombre": "Pomelada con frutilla"
+       },
+       {
+        "id": "limonada",
+        "nombre": "Limonada clásica"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "san-pellegrino",
+    "categoria": "bebidas",
+    "nombre": "Agua San Pellegrino",
+    "precio": 7000
+   },
+   {
+    "id": "acqua-panna",
+    "categoria": "bebidas",
+    "nombre": "Acqua Panna",
+    "precio": 7000
+   },
+   {
+    "id": "agua-mineral",
+    "categoria": "bebidas",
+    "nombre": "Agua mineral",
+    "descripcion": "Con o sin gas.",
+    "precio": 5000,
+    "opciones": [
+     {
+      "id": "gas",
+      "nombre": "Agua",
+      "valores": [
+       {
+        "id": "sin",
+        "nombre": "Sin gas"
+       },
+       {
+        "id": "con",
+        "nombre": "Con gas"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gaseosa",
+    "categoria": "bebidas",
+    "nombre": "Gaseosa",
+    "descripcion": "Línea Coca-Cola.",
+    "precio": 5000
+   },
+   {
+    "id": "bolsa-stand-alone",
+    "categoria": "grano",
+    "nombre": "Stand Alone · ¼ kg",
+    "descripcion": "Café de especialidad tostado para JISU, en grano.",
+    "precio": null,
+    "opciones": [
+     {
+      "id": "molienda",
+      "nombre": "Molienda",
+      "valores": [
+       {
+        "id": "grano",
+        "nombre": "En grano"
+       },
+       {
+        "id": "filtro",
+        "nombre": "Para filtro"
+       },
+       {
+        "id": "espresso",
+        "nombre": "Para espresso"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "textos": {
+  "tuPedido": "Tu pedido para retirar",
+  "verPedido": "Ver mi pedido",
+  "carritoVacio": "Todavía no elegiste tu café.",
+  "carritoVacioSub": "Elegí algo de la carta y lo tenés listo cuando llegás.",
+  "rhTitulo": "¿A qué hora pasás?",
+  "enviarPedido": "Enviar pedido",
+  "pedidoListo": "¡Listo! Ya está en el mostrador",
+  "waPedido": "Hola JISU! Quiero pedir para retirar:",
+  "retiro": "Retiro en el mostrador",
+  "seguir": "Seguir eligiendo",
+  "sedeRetiro": "¿En qué JISU lo retirás?"
+ }
+}
