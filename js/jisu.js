@@ -510,6 +510,7 @@
       obj.classList.add('listo');
       const r = horaRetiro();
       $('.h', listo).textContent = r.otroDia ? r.texto.replace(/^sale/i, 'Mañana') : r.texto;
+      $('.h', listo).classList.toggle('largo', !!r.otroDia);
       $('.d', listo).textContent = c.nom;
       $('.d2', listo).textContent = `Retirás en ${PUNTO_CORTO[punto] || NOMBRE_PUNTO[punto]}`;
       void aSup.offsetWidth;
@@ -529,7 +530,7 @@
         }
         $('span', bVuelta).textContent = 'Ver mi pedido';
         bOtro.hidden = false;
-        aviso(`${c.nom} sumado a tu pedido · ${r.texto.toLowerCase()} hs`);
+        aviso(`${c.nom} sumado a tu pedido · ${r.otroDia ? r.texto.replace(/^sale/i, 'sale mañana') .toLowerCase() : r.texto.toLowerCase()} hs`);
       }, dur);
     }, reduce ? 20 : 640);
   }

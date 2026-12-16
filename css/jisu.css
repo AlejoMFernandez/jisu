@@ -521,3 +521,6 @@ html{scrollbar-gutter:stable}
 .rl-listo .h{font-size:calc(var(--W)*.068)}
 @media (max-width:767px){.rl-listo .h{font-size:calc(var(--W)*.056)}.rl-listo{bottom:31%}}
 @media (max-width:374px){.rl-listo .d{font-size:12px}}
+/* revisión 6 */
+.rl-listo .h.largo{font-size:calc(var(--W)*.05)}
+@media (max-width:767px){.rl-listo .h.largo{font-size:calc(var(--W)*.046)}.pie{padding-bottom:calc(104px + env(safe-area-inset-bottom))}}
