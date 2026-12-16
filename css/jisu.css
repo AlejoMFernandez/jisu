@@ -514,3 +514,10 @@ html.pill-off .kit-demo-pill{opacity:0;pointer-events:none;transform:translateY(
 .plaza .blq .tl{background-image:linear-gradient(var(--junta) 1.5px,transparent 1.5px),linear-gradient(90deg,var(--junta) 1.5px,transparent 1.5px);background-size:calc(var(--t)/2) calc(var(--t)/2)}
 @media (max-width:767px){.toast{width:calc(100vw - 40px);text-align:center}}
 html{scrollbar-gutter:stable}
+/* revisión 5: en el estado listo solo queda la etiqueta de salida */
+.rl-obj.listo .rl-info{opacity:0!important;visibility:hidden}
+.rl-listo{padding:0 24%}
+.rl-listo .d{font-size:13px;overflow:hidden;text-overflow:ellipsis}
+.rl-listo .h{font-size:calc(var(--W)*.068)}
+@media (max-width:767px){.rl-listo .h{font-size:calc(var(--W)*.056)}.rl-listo{bottom:31%}}
+@media (max-width:374px){.rl-listo .d{font-size:12px}}

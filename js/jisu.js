@@ -142,7 +142,8 @@
 
   /* ---------------- barra y menú ---------------- */
   const barra = $('.barra');
-  const fija = () => barra.classList.toggle('fija', scrollY > 40);
+  // con una ventana del kit abierta el scroll se bloquea en 0: la barra no cambia de estado
+  const fija = () => { if (html.classList.contains('kit-lock')) return; barra.classList.toggle('fija', scrollY > 40); };
   addEventListener('scroll', fija, { passive: true }); fija();
   const menu = $('#menu'), bMenu = $('.b-menu');
   let scMenu = 0;
@@ -478,6 +479,7 @@
   }
   $$('.chip').forEach(b => b.addEventListener('click', () => { min = +b.dataset.min; $$('.chip').forEach(x => x.setAttribute('aria-pressed', x === b)); }));
   const NOMBRE_PUNTO = { madero: 'Puerto Madero', palermo: 'Palermo Hollywood' };
+  const PUNTO_CORTO = { madero: 'Madero', palermo: 'Palermo' };
   function setPunto(id) { punto = id; bPunto.textContent = NOMBRE_PUNTO[id] || id; }
   bPunto.addEventListener('click', () => { const ids = Object.keys(NOMBRE_PUNTO); setPunto(ids[(ids.indexOf(punto) + 1) % ids.length]); kit?.carrito?.setSucursal(punto); });
 
@@ -507,9 +509,9 @@
       foto.style.opacity = 1;
       obj.classList.add('listo');
       const r = horaRetiro();
-      $('.h', listo).textContent = r.texto;
+      $('.h', listo).textContent = r.otroDia ? r.texto.replace(/^sale/i, 'Mañana') : r.texto;
       $('.d', listo).textContent = c.nom;
-      $('.d2', listo).textContent = `${r.otroDia ? 'Próximo día · ' : ''}Retirás en ${NOMBRE_PUNTO[punto]}`;
+      $('.d2', listo).textContent = `Retirás en ${PUNTO_CORTO[punto] || NOMBRE_PUNTO[punto]}`;
       void aSup.offsetWidth;
       const dur = reduce ? 10 : 2600;
       aSup.style.transition = `transform ${dur}ms linear`;
